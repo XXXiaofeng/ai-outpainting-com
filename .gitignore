@@ -39,3 +39,10 @@ next-env.d.ts
 
 .idea
 yarn.lock
+
+# 密钥文件一律不进版本库（2026-12-08 由 secret-vault 审计补上）
+.env
+.env.*
+!.env.example
+*.bak
+*.pre-vault.bak
